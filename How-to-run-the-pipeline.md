@@ -11,7 +11,7 @@ $ chmod a+x *.pl *.py *.sh
 
 $ cp sample.config config
 
-4. Open config using a text editor and modify the parameters accordingly. See Config Parameter Descriptions page.
+4. Open config using a text editor and modify the parameters accordingly. See [Config Parameter Descriptions](https://github.com/InternationalRiceResearchInstitute/variant-calling-pipeline/wiki/Config-parameters-description) page.
 
 $ vi config
 
